@@ -1,0 +1,12 @@
+{
+  "name": "CyberAlert Africa",
+  "description": "Expert AI fraud detection for Sub-Saharan Africa. Analyze documents, audio, video, and text to spot deepfakes, MoMo scams, and social engineering attacks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "multimodal_analysis",
+    "fraud_detection_africa"
+  ]
+}
